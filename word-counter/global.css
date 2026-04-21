@@ -1,0 +1,50 @@
+body {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+    color: #f1f0f0;
+}
+.main{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+    margin-top: 50px;
+    width: 50%;
+    height: 300px;
+    border: 1px solid #ccc;
+    background: #2d4151;
+}
+
+label {
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+textarea {
+    padding: 10px;
+    font-size: 16px;
+    margin-bottom: 20px;
+    resize: vertical;
+
+}
+button {
+    padding: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    width: 120px;
+    background: #d64949;
+    color: #f1f1f1;
+    border: 4px solid #bf6565;
+}
+#result {
+    margin-top: 20px;
+    font-size: 18px;
+    color: #333;
+    background: #71d1f7;
+    padding: 10px;
+    height: 160px;
+}
